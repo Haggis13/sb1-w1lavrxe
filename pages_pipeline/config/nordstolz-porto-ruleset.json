@@ -1,0 +1,122 @@
+{
+  "version": "1.0.0",
+  "brand": "Nordstolz",
+  "theme": "Porto",
+  "colors": {
+    "primary": "#1a1a2e",
+    "secondary": "#16213e",
+    "accent": "#e94560",
+    "accent_hover": "#d63d56",
+    "background": "#ffffff",
+    "background_alt": "#f8f9fa",
+    "text_primary": "#1a1a2e",
+    "text_secondary": "#6c757d",
+    "text_light": "#ffffff",
+    "border": "#dee2e6",
+    "success": "#28a745",
+    "warning": "#ffc107",
+    "error": "#dc3545",
+    "trust_badge": "#2d5a27"
+  },
+  "typography": {
+    "font_family_heading": "'Playfair Display', Georgia, serif",
+    "font_family_body": "'Open Sans', -apple-system, BlinkMacSystemFont, sans-serif",
+    "font_size_base": "16px",
+    "font_size_h1": "clamp(2rem, 5vw, 3.5rem)",
+    "font_size_h2": "clamp(1.5rem, 4vw, 2.5rem)",
+    "font_size_h3": "clamp(1.25rem, 3vw, 1.75rem)",
+    "font_size_h4": "1.25rem",
+    "font_size_body": "1rem",
+    "font_size_small": "0.875rem",
+    "line_height_heading": "1.2",
+    "line_height_body": "1.6",
+    "font_weight_normal": "400",
+    "font_weight_medium": "500",
+    "font_weight_semibold": "600",
+    "font_weight_bold": "700"
+  },
+  "spacing": {
+    "xs": "0.25rem",
+    "sm": "0.5rem",
+    "md": "1rem",
+    "lg": "1.5rem",
+    "xl": "2rem",
+    "xxl": "3rem",
+    "section_padding_mobile": "2rem 1rem",
+    "section_padding_tablet": "3rem 2rem",
+    "section_padding_desktop": "4rem 3rem",
+    "container_max_width": "1200px"
+  },
+  "breakpoints": {
+    "mobile": "0px",
+    "tablet": "768px",
+    "desktop": "1025px",
+    "wide": "1440px"
+  },
+  "shadows": {
+    "sm": "0 1px 2px rgba(0,0,0,0.05)",
+    "md": "0 4px 6px rgba(0,0,0,0.1)",
+    "lg": "0 10px 15px rgba(0,0,0,0.1)",
+    "xl": "0 20px 25px rgba(0,0,0,0.15)"
+  },
+  "borders": {
+    "radius_sm": "4px",
+    "radius_md": "8px",
+    "radius_lg": "12px",
+    "radius_full": "9999px",
+    "width": "1px"
+  },
+  "buttons": {
+    "primary": {
+      "background": "#e94560",
+      "color": "#ffffff",
+      "border": "none",
+      "padding": "0.875rem 2rem",
+      "border_radius": "4px",
+      "font_weight": "600",
+      "text_transform": "uppercase",
+      "letter_spacing": "0.05em",
+      "hover_background": "#d63d56"
+    },
+    "secondary": {
+      "background": "transparent",
+      "color": "#1a1a2e",
+      "border": "2px solid #1a1a2e",
+      "padding": "0.875rem 2rem",
+      "border_radius": "4px",
+      "font_weight": "600",
+      "hover_background": "#1a1a2e",
+      "hover_color": "#ffffff"
+    }
+  },
+  "elementor": {
+    "container_classes": {
+      "hero": "nordstolz-hero porto-section",
+      "trust": "nordstolz-trust porto-trust-bar",
+      "content": "nordstolz-content porto-content",
+      "proof": "nordstolz-proof porto-testimonials",
+      "cta": "nordstolz-cta porto-cta"
+    },
+    "widget_mapping": {
+      "heading": "heading",
+      "text": "text-editor",
+      "button": "button",
+      "image": "image",
+      "icon_list": "icon-list",
+      "divider": "divider",
+      "spacer": "spacer",
+      "icon_box": "icon-box"
+    }
+  },
+  "seo": {
+    "title_max_length": 60,
+    "title_min_length": 30,
+    "description_max_length": 160,
+    "description_min_length": 120,
+    "min_content_length": 2500,
+    "min_headings": 3,
+    "min_internal_links": 2,
+    "keyword_density_min": 0.5,
+    "keyword_density_max": 2.5
+  }
+}
